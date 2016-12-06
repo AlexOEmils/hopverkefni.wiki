@@ -13,4 +13,4 @@ Alexander: Vefsíðuhönnuður.
 Gunnar: Upplýsingasafnari. 
 Gummi: Github-síðuhönnuður.
 
-******Allir voru jafnir :)******
+**Allir voru jafnir :)**
